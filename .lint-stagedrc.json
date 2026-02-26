@@ -1,4 +1,0 @@
-{
-  "*.{js,ts,vue,css,md}": ["eslint --fix"],
-  "*": ["nuxt typecheck"]
-}
